@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Get Your personalized Name</title>
+  </head>
+  <body>
+    <h1>Get Your personalized Name</h1>
+    <!-- <h2>Click the button to generate a random name for your company</h2> -->
+    <!-- <button onclick="NameGenerator(prefix, p, name, n, sufix, s)">Generate Name</button> -->
+    <p id="demo"></p>
+    <script>
+      // let prefix= { 1: "Crazy", 2: "Amazing", 3: "Fire", 4: "Super", 5: "Incredible", 6: "Fantastic", 7: "Awesome", 8: "Brilliant" }
+      // let name= { 1: "Engine", 2: "Innovations", 3: "Solutions", 4: "Ventures", 5: "Dynamics", 6: "Technologies", 7: "Systems", 8: "Concepts" }
+      // let sufix ={ 1: "Bros", 2: "Limited", 3: "Hub", 4: "Group", 5: "Inc", 6: "LLC", 7: "Corp", 8: "Enterprises" }
+      // let p = Math.floor(Math.random()*8)+1;
+      // let n = Math.floor(Math.random()*8)+1;
+      // let s = Math.floor(Math.random()*8)+1;
+
+      // function NameGenerator(prefix,p, name,n, sufix,s)
+      // {
+      // console.log(` ${prefix[p]}_${name[n]}_${sufix[s]} `)
+      // }
+      // NameGenerator(prefix,p, name,n, sufix,s)
+
+      // =========================CAN ALSO DO AS =====================================
+      // let prefix = {
+      //   1: "Crazy",
+      //   2: "Amazing",
+      //   3: "Fire",
+      //   4: "Super",
+      //   5: "Incredible",
+      //   6: "Fantastic",
+      //   7: "Awesome",
+      //   8: "Brilliant",
+      // };
+
+      // let name = {
+      //   1: "Engine",
+      //   2: "Innovations",
+      //   3: "Solutions",
+      //   4: "Ventures",
+      //   5: "Dynamics",
+      //   6: "Technologies",
+      //   7: "Systems",
+      //   8: "Concepts",
+      // };
+      // let sufix = {
+      //   1: "Bros",
+      //   2: "Limited",
+      //   3: "Hub",
+      //   4: "Group",
+      //   5: "Inc",
+      //   6: "LLC",
+      //   7: "Corp",
+      //   8: "Enterprises",
+      // };
+
+      // function NameGenerator(prefix, name, sufix) {
+      //   let p = Math.floor(Math.random() * 8) + 1;
+      //   let n = Math.floor(Math.random() * 8) + 1;
+      //   let s = Math.floor(Math.random() * 8) + 1;
+      //   console.log(` ${prefix[p]}_${name[n]}_${sufix[s]} `);
+      // }
+      // NameGenerator(prefix, name, sufix);
+
+      // =============================================OR LIKE THIS USING KEY TO ACCESS THE VALUES===========================================
+      let name = prompt("Enter the name you want to modify");
+      let prefix = {
+        1: "Crazy",
+        2: "Amazing",
+        3: "Fire",
+        4: "Super",
+        5: "Incredible",
+        6: "Fantastic",
+        7: "Awesome",
+        8: "Brilliant",
+      };
+      let sufix = {
+        1: "Bros",
+        2: "Limited",
+        3: "Hub",
+        4: "Group",
+        5: "Inc",
+        6: "LLC",
+        7: "Corp",
+        8: "Enterprises",
+      };
+
+      // console.log(keys);
+      // console.log(keys.length);
+      function NameGenerator(prefix, name, sufix) {
+        let keys = Object.keys(prefix);
+        let p = Math.floor(Math.random() * keys.length);
+        let s = Math.floor(Math.random() * keys.length);
+
+        console.log(` ${prefix[p]}_${name}_${sufix[s]} `);
+      }
+      NameGenerator(prefix, name, sufix);
+    </script>
+  </body>
+</html>
